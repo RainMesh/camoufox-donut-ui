@@ -1,0 +1,20 @@
+# Build & release outputs
+/dist/
+/web/node_modules/
+/web/.next/
+/web/out/
+/web/coverage/
+/web/*.tsbuildinfo
+/web/next-env.d.ts
+
+# Local environment & logs
+.env*
+*.log
+*.bak
+*.db
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
